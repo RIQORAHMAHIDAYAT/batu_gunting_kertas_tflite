@@ -1,6 +1,6 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <application
-        android:label="campus_mobile_tflite"
+        android:label="batu_gunting_kertas_tflite"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity

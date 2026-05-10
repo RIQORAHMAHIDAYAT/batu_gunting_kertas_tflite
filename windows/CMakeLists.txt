@@ -4,7 +4,7 @@ project(campus_mobile_tflite LANGUAGES CXX)
 
 # The name of the executable created for the application. Change this to change
 # the on-disk name of your application.
-set(BINARY_NAME "campus_mobile_tflite")
+set(BINARY_NAME "batu_gunting_kertas_tflite")
 
 # Explicitly opt in to modern CMake behaviors to avoid warnings with recent
 # versions of CMake.

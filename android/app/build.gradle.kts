@@ -6,7 +6,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.campus_mobile_tflite"
+    namespace = "com.example.batu_gunting_kertas_tflite"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
@@ -21,7 +21,7 @@ android {
 
     defaultConfig {
         // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
-        applicationId = "com.example.campus_mobile_tflite"
+        applicationId = "com.example.batu_gunting_kertas_tflite"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = flutter.minSdkVersion

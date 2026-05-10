@@ -1,6 +1,6 @@
 {
-    "name": "campus_mobile_tflite",
-    "short_name": "campus_mobile_tflite",
+    "name": "batu_gunting_kertas_tflite",
+    "short_name": "batu_gunting_kertas_tflite",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",

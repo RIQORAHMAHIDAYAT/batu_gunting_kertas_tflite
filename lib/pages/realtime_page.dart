@@ -100,9 +100,11 @@ class _RealtimeState extends State<RealtimePage> {
             children: [
               Icon(Icons.error_outline, size: 64, color: Colors.red),
               SizedBox(height: 16),
-              Text(_errorMessage!,
-                  textAlign: TextAlign.center,
-                  style: TextStyle(fontSize: 16, color: Colors.red.shade800)),
+              Text(
+                _errorMessage!,
+                textAlign: TextAlign.center,
+                style: TextStyle(fontSize: 16, color: Colors.red.shade800),
+              ),
             ],
           ),
         ),
@@ -117,9 +119,9 @@ class _RealtimeState extends State<RealtimePage> {
           children: [
             CircularProgressIndicator(),
             SizedBox(height: 16),
-            Text(_modelLoading
-                ? 'Memuat model...'
-                : 'Menginisialisasi kamera...'),
+            Text(
+              _modelLoading ? 'Memuat model...' : 'Menginisialisasi kamera...',
+            ),
           ],
         ),
       );
@@ -165,36 +167,49 @@ class _RealtimeState extends State<RealtimePage> {
                     SizedBox(height: 12),
 
                     // Semua label
-                    ..._results!.entries.take(3).map((e) => Padding(
-                          padding: EdgeInsets.symmetric(vertical: 3),
-                          child: Row(children: [
-                            Expanded(
-                              flex: 3,
-                              child: Text(e.key,
-                                  maxLines: 1,
-                                  overflow: TextOverflow.ellipsis,
-                                  style: TextStyle(
+                    ..._results!.entries
+                        .take(3)
+                        .map(
+                          (e) => Padding(
+                            padding: EdgeInsets.symmetric(vertical: 3),
+                            child: Row(
+                              children: [
+                                Expanded(
+                                  flex: 3,
+                                  child: Text(
+                                    e.key,
+                                    maxLines: 1,
+                                    overflow: TextOverflow.ellipsis,
+                                    style: TextStyle(
                                       fontWeight: FontWeight.w600,
-                                      fontSize: 14)),
+                                      fontSize: 14,
+                                    ),
+                                  ),
+                                ),
+                                Expanded(
+                                  flex: 7,
+                                  child: LinearProgressIndicator(
+                                    value: e.value,
+                                    minHeight: 8,
+                                    borderRadius: BorderRadius.circular(5),
+                                  ),
+                                ),
+                                SizedBox(width: 8),
+                                Text(
+                                  '${(e.value * 100).toStringAsFixed(1)}%',
+                                  style: TextStyle(fontSize: 12),
+                                ),
+                              ],
                             ),
-                            Expanded(
-                              flex: 7,
-                              child: LinearProgressIndicator(
-                                value: e.value,
-                                minHeight: 8,
-                                borderRadius: BorderRadius.circular(5),
-                              ),
-                            ),
-                            SizedBox(width: 8),
-                            Text('${(e.value * 100).toStringAsFixed(1)}%',
-                                style: TextStyle(fontSize: 12)),
-                          ]),
-                        )),
+                          ),
+                        ),
                   ],
                 )
               : Center(
-                  child: Text('Arahkan kamera ke objek...',
-                      style: TextStyle(fontSize: 16, color: Colors.grey)),
+                  child: Text(
+                    'Arahkan kamera ke objek...',
+                    style: TextStyle(fontSize: 16, color: Colors.grey),
+                  ),
                 ),
         ),
 
@@ -204,16 +219,24 @@ class _RealtimeState extends State<RealtimePage> {
           margin: EdgeInsets.all(16),
           padding: EdgeInsets.all(16),
           decoration: BoxDecoration(
-            color: Theme.of(context).colorScheme.surfaceContainerHighest.withOpacity(0.5),
+            color: Theme.of(
+              context,
+            ).colorScheme.surfaceContainerHighest.withOpacity(0.5),
             borderRadius: BorderRadius.circular(15),
-            border: Border.all(color: Theme.of(context).colorScheme.outlineVariant),
+            border: Border.all(
+              color: Theme.of(context).colorScheme.outlineVariant,
+            ),
           ),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Row(
                 children: [
-                  Icon(Icons.person, size: 20, color: Theme.of(context).colorScheme.primary),
+                  Icon(
+                    Icons.person,
+                    size: 20,
+                    color: Theme.of(context).colorScheme.primary,
+                  ),
                   SizedBox(width: 8),
                   Text(
                     'Nama: Riqo Rahma Hidayat',
@@ -224,15 +247,23 @@ class _RealtimeState extends State<RealtimePage> {
               SizedBox(height: 4),
               Row(
                 children: [
-                  Icon(Icons.class_, size: 20, color: Theme.of(context).colorScheme.primary),
+                  Icon(
+                    Icons.class_,
+                    size: 20,
+                    color: Theme.of(context).colorScheme.primary,
+                  ),
                   SizedBox(width: 8),
-                  Text('Kelas: 5 C', style: TextStyle(fontSize: 14)),
+                  Text('Kelas: 6C', style: TextStyle(fontSize: 14)),
                 ],
               ),
               SizedBox(height: 4),
               Row(
                 children: [
-                  Icon(Icons.badge, size: 20, color: Theme.of(context).colorScheme.primary),
+                  Icon(
+                    Icons.badge,
+                    size: 20,
+                    color: Theme.of(context).colorScheme.primary,
+                  ),
                   SizedBox(width: 8),
                   Text('NIM: 23090165', style: TextStyle(fontSize: 14)),
                 ],
